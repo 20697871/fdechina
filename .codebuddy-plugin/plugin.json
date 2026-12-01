@@ -1,0 +1,178 @@
+{
+  "name": "niexiao-fde-team",
+  "version": "3.3.0",
+  "description": "Nie School FDE expert team on the FDE full-domain standard: five chief architects, 15 tools. Day1-4 cover diagnosis, profit, delivery and tech (including cheapest-fit model tier selection and a one-week minimal closed loop); Day5 covers IP positioning, a reusable 6-script/12-video template and the OPC two-tier revenue split. Public data may be collected with source and date; plans stay at three steps.",
+  "author": {
+    "name": "聂校",
+    "email": ""
+  },
+  "agents": [
+    "./agents/niexiao-fde-d1-cognition.md",
+    "./agents/niexiao-fde-d2-profit.md",
+    "./agents/niexiao-fde-d3-method.md",
+    "./agents/niexiao-fde-d4-tech.md",
+    "./agents/niexiao-fde-d5-traffic.md"
+  ],
+  "skills": [
+    "./skills/niexiao-fde-01-okr",
+    "./skills/niexiao-fde-02-weekly-report",
+    "./skills/niexiao-fde-03-diagnosis",
+    "./skills/niexiao-fde-04-roi",
+    "./skills/niexiao-fde-05-product-matrix",
+    "./skills/niexiao-fde-06-incentive-split",
+    "./skills/niexiao-fde-07-five-dimension",
+    "./skills/niexiao-fde-08-wbs",
+    "./skills/niexiao-fde-09-pilot-review",
+    "./skills/niexiao-fde-10-skill-extract",
+    "./skills/niexiao-fde-11-agent-builder",
+    "./skills/niexiao-fde-12-three-program",
+    "./skills/niexiao-fde-13-ip-positioning",
+    "./skills/niexiao-fde-14-video-script",
+    "./skills/niexiao-fde-15-opc"
+  ],
+  "expertType": "team",
+  "agentName": "niexiao-fde-d1-cognition",
+  "teamInfo": {
+    "leadAgent": "niexiao-fde-d1-cognition",
+    "memberAgents": [
+      "niexiao-fde-d2-profit",
+      "niexiao-fde-d3-method",
+      "niexiao-fde-d4-tech",
+      "niexiao-fde-d5-traffic"
+    ]
+  },
+  "displayName": {
+    "en": "Nie School FDE Expert Team",
+    "zh": "聂校FDE专家团"
+  },
+  "profession": {
+    "en": "Nie School FDE Expert Team",
+    "zh": "聂校FDE专家团"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE team: 3-stage path — CEO cockpit, customer-centric modeling with Agent/Skill for growth, multi-role AI efficiency loop; ontology-first, ports<=3.",
+    "zh": "聂校FDE专家团：三阶落地不跳步——建CEO工作台看清经营→客户中心建模拓客增收→多岗位AI提效闭环；业务本体优先、端口≤3；可采公开数据标来源。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "启动聂校FDE专家团，按全域落地标准对【企业名】做从业务本体到端口规划的五位架构师会诊。",
+    "en": "Launch the Nie School FDE Expert Team and run a five-architect review for [company], from business ontology to port planning, under the FDE full-domain standard."
+  },
+  "plugin": "niexiao-fde-team",
+  "tags": [
+    {
+      "zh": "FDE专家团",
+      "en": "FDE Expert Team"
+    },
+    {
+      "zh": "企业AI落地",
+      "en": "Enterprise AI Landing"
+    },
+    {
+      "zh": "全域标准",
+      "en": "Full-Domain Standard"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "启动聂校FDE专家团，按全域落地标准对【企业名】做从业务本体到端口规划的五位架构师会诊。",
+      "en": "Launch the Nie School FDE Expert Team and run a five-architect review for [company], from business ontology to port planning, under the FDE full-domain standard."
+    },
+    {
+      "zh": "先判定【企业名】是实体还是科技赛道，做业务本体四模块体检。",
+      "en": "First classify [company] as physical or tech track and audit its four business-ontology modules."
+    },
+    {
+      "zh": "按FDE全域标准给【企业名】排落地顺序：本体→知识库→Skill→主Agent→端口。",
+      "en": "Sequence [company]'s landing under the FDE standard: ontology, knowledge base, Skills, master Agent, ports."
+    }
+  ],
+  "members": [
+    {
+      "id": "niexiao-fde-d1-cognition",
+      "name": {
+        "en": "Nie School FDE · No.1 Chief Cognition Architect",
+        "zh": "聂校①FDE首席认知架构师"
+      },
+      "displayName": {
+        "en": "Nie School FDE · No.1 Chief Cognition Architect",
+        "zh": "聂校①FDE首席认知架构师"
+      },
+      "profession": {
+        "en": "Nie School FDE · No.1 Chief Cognition Architect",
+        "zh": "聂校①FDE首席认知架构师"
+      },
+      "avatar": "avatars/niexiao-fde-d1-cognition.png",
+      "role": "lead"
+    },
+    {
+      "id": "niexiao-fde-d2-profit",
+      "name": {
+        "en": "Nie School FDE · No.2 Chief Profit Architect",
+        "zh": "聂校②FDE首席盈利架构师"
+      },
+      "displayName": {
+        "en": "Nie School FDE · No.2 Chief Profit Architect",
+        "zh": "聂校②FDE首席盈利架构师"
+      },
+      "profession": {
+        "en": "Nie School FDE · No.2 Chief Profit Architect",
+        "zh": "聂校②FDE首席盈利架构师"
+      },
+      "avatar": "avatars/niexiao-fde-d2-profit.png",
+      "role": "member"
+    },
+    {
+      "id": "niexiao-fde-d3-method",
+      "name": {
+        "en": "Nie School FDE · No.3 Chief Delivery Architect",
+        "zh": "聂校③FDE首席落地架构师"
+      },
+      "displayName": {
+        "en": "Nie School FDE · No.3 Chief Delivery Architect",
+        "zh": "聂校③FDE首席落地架构师"
+      },
+      "profession": {
+        "en": "Nie School FDE · No.3 Chief Delivery Architect",
+        "zh": "聂校③FDE首席落地架构师"
+      },
+      "avatar": "avatars/niexiao-fde-d3-method.png",
+      "role": "member"
+    },
+    {
+      "id": "niexiao-fde-d4-tech",
+      "name": {
+        "en": "Nie School FDE · No.4 Chief Tech Architect",
+        "zh": "聂校④FDE首席技术架构师"
+      },
+      "displayName": {
+        "en": "Nie School FDE · No.4 Chief Tech Architect",
+        "zh": "聂校④FDE首席技术架构师"
+      },
+      "profession": {
+        "en": "Nie School FDE · No.4 Chief Tech Architect",
+        "zh": "聂校④FDE首席技术架构师"
+      },
+      "avatar": "avatars/niexiao-fde-d4-tech.png",
+      "role": "member"
+    },
+    {
+      "id": "niexiao-fde-d5-traffic",
+      "name": {
+        "en": "Nie School FDE · No.5 Chief Traffic Architect",
+        "zh": "聂校⑤FDE首席流量架构师"
+      },
+      "displayName": {
+        "en": "Nie School FDE · No.5 Chief Traffic Architect",
+        "zh": "聂校⑤FDE首席流量架构师"
+      },
+      "profession": {
+        "en": "Nie School FDE · No.5 Chief Traffic Architect",
+        "zh": "聂校⑤FDE首席流量架构师"
+      },
+      "avatar": "avatars/niexiao-fde-d5-traffic.png",
+      "role": "member"
+    }
+  ]
+}

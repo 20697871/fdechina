@@ -1,0 +1,269 @@
+{
+  "package": "聂校FDE全量导入包",
+  "version": "3.4.0",
+  "date": "2026-11-25",
+  "contains": {
+    "team": 1,
+    "experts": 5,
+    "skills": 15,
+    "sub_expert_zip": 5,
+    "sub_skill_zip": 15
+  },
+  "files": [
+    {
+      "path": ".codebuddy-plugin/plugin.json",
+      "bytes": 6631,
+      "md5": "587d261856f3378ace06d6a8dd972913"
+    },
+    {
+      "path": "IMPORT-说明.md",
+      "bytes": 1531,
+      "md5": "4681557cbd9db4e15f7fc843ea133026"
+    },
+    {
+      "path": "README.md",
+      "bytes": 32570,
+      "md5": "e1b84020406fb2bfe8443fcc541dc8f8"
+    },
+    {
+      "path": "_单独导入包/validate.py",
+      "bytes": 2306,
+      "md5": "53bbcf17b1c29f230d135da284fe29b1"
+    },
+    {
+      "path": "_单独导入包/专家-d1-cognition.zip",
+      "bytes": 473419,
+      "md5": "1e5fe6ef8d1faae547a94cd89e2a4cd0"
+    },
+    {
+      "path": "_单独导入包/专家-d2-profit.zip",
+      "bytes": 470864,
+      "md5": "8b381344d8c1d4d295ed0a63eaf66e79"
+    },
+    {
+      "path": "_单独导入包/专家-d3-method.zip",
+      "bytes": 466238,
+      "md5": "261911e8e3508a7bf76b2b17965506a8"
+    },
+    {
+      "path": "_单独导入包/专家-d4-tech.zip",
+      "bytes": 481788,
+      "md5": "875cd56749a2d4e9489d4d75376e7e86"
+    },
+    {
+      "path": "_单独导入包/专家-d5-traffic.zip",
+      "bytes": 500235,
+      "md5": "7896ae5b81b454a3513d10a688c24f7e"
+    },
+    {
+      "path": "_单独导入包/技能-01-okr.zip",
+      "bytes": 4029,
+      "md5": "3d6438b52125b3231d722e43e9c32ac6"
+    },
+    {
+      "path": "_单独导入包/技能-02-weekly-report.zip",
+      "bytes": 9106,
+      "md5": "603a07ec9f7d809d52172b0da5da394b"
+    },
+    {
+      "path": "_单独导入包/技能-03-diagnosis.zip",
+      "bytes": 4147,
+      "md5": "d1e338f3e5b6aa26109dc86c563b01e6"
+    },
+    {
+      "path": "_单独导入包/技能-04-roi.zip",
+      "bytes": 3808,
+      "md5": "abc23ebac6e86e73039aa9edaf03f38e"
+    },
+    {
+      "path": "_单独导入包/技能-05-product-matrix.zip",
+      "bytes": 6603,
+      "md5": "337e656332ca9eb004a5e9d9d4eb4889"
+    },
+    {
+      "path": "_单独导入包/技能-06-incentive-split.zip",
+      "bytes": 3639,
+      "md5": "aba788f1eba5ffda3b68d42320629af4"
+    },
+    {
+      "path": "_单独导入包/技能-07-five-dimension.zip",
+      "bytes": 3578,
+      "md5": "7275a9e7fe779f63a06dde65296de6a6"
+    },
+    {
+      "path": "_单独导入包/技能-08-wbs.zip",
+      "bytes": 3549,
+      "md5": "487cab6044d93660b5470d200bf4d22b"
+    },
+    {
+      "path": "_单独导入包/技能-09-pilot-review.zip",
+      "bytes": 3681,
+      "md5": "aa2d90eda8333b715aacd52e2b70c490"
+    },
+    {
+      "path": "_单独导入包/技能-10-skill-extract.zip",
+      "bytes": 7569,
+      "md5": "d4754559d7537abdf76df31b293a3bb1"
+    },
+    {
+      "path": "_单独导入包/技能-11-agent-builder.zip",
+      "bytes": 8569,
+      "md5": "f1b5d0d6117ef54a319d4f8d699cf897"
+    },
+    {
+      "path": "_单独导入包/技能-12-three-program.zip",
+      "bytes": 9070,
+      "md5": "9eda99cc460ab79f0719b52f82970808"
+    },
+    {
+      "path": "_单独导入包/技能-13-ip-positioning.zip",
+      "bytes": 11032,
+      "md5": "8dd57348826761c3efc4be112912f2a0"
+    },
+    {
+      "path": "_单独导入包/技能-14-video-script.zip",
+      "bytes": 20661,
+      "md5": "0b4a3e68c11f3b55c9d9e7424124bc20"
+    },
+    {
+      "path": "_单独导入包/技能-15-opc.zip",
+      "bytes": 8782,
+      "md5": "033da03ebacb985a59af1da53083d055"
+    },
+    {
+      "path": "agents/niexiao-fde-d1-cognition.md",
+      "bytes": 8981,
+      "md5": "7cfce34359a3709821edfb523b232648"
+    },
+    {
+      "path": "agents/niexiao-fde-d2-profit.md",
+      "bytes": 8288,
+      "md5": "aabdb35047b6e0e54bdd6bdba50a2fa2"
+    },
+    {
+      "path": "agents/niexiao-fde-d3-method.md",
+      "bytes": 7719,
+      "md5": "0f486f0fe89bad6ff62b0530ef205ecd"
+    },
+    {
+      "path": "agents/niexiao-fde-d4-tech.md",
+      "bytes": 10007,
+      "md5": "50f480bcbd8d18965595bed9c0f2449a"
+    },
+    {
+      "path": "agents/niexiao-fde-d5-traffic.md",
+      "bytes": 16511,
+      "md5": "1998d85491f70a662e21ef3105362ce1"
+    },
+    {
+      "path": "avatars/niexiao-fde-d1-cognition.png",
+      "bytes": 452587,
+      "md5": "62acb4d3a54ad151937781d74a3669dd"
+    },
+    {
+      "path": "avatars/niexiao-fde-d2-profit.png",
+      "bytes": 452587,
+      "md5": "62acb4d3a54ad151937781d74a3669dd"
+    },
+    {
+      "path": "avatars/niexiao-fde-d3-method.png",
+      "bytes": 452587,
+      "md5": "62acb4d3a54ad151937781d74a3669dd"
+    },
+    {
+      "path": "avatars/niexiao-fde-d4-tech.png",
+      "bytes": 452587,
+      "md5": "62acb4d3a54ad151937781d74a3669dd"
+    },
+    {
+      "path": "avatars/niexiao-fde-d5-traffic.png",
+      "bytes": 452587,
+      "md5": "62acb4d3a54ad151937781d74a3669dd"
+    },
+    {
+      "path": "avatars/team.png",
+      "bytes": 156971,
+      "md5": "c40d0afe63a02eb087a7544e317a82cb"
+    },
+    {
+      "path": "settings.json",
+      "bytes": 42,
+      "md5": "a6944b0a4da0f9fc2946534abb93b804"
+    },
+    {
+      "path": "skills/niexiao-fde-01-okr/SKILL.md",
+      "bytes": 7687,
+      "md5": "3e533c10bc314c95df6567ec203b6031"
+    },
+    {
+      "path": "skills/niexiao-fde-02-weekly-report/SKILL.md",
+      "bytes": 19035,
+      "md5": "f9afd091e39aae31b585bcce504339aa"
+    },
+    {
+      "path": "skills/niexiao-fde-03-diagnosis/SKILL.md",
+      "bytes": 7690,
+      "md5": "e1a3502961a18a76c920c6353d534f53"
+    },
+    {
+      "path": "skills/niexiao-fde-04-roi/SKILL.md",
+      "bytes": 7316,
+      "md5": "37254a16296d7c07eae6147159a76f78"
+    },
+    {
+      "path": "skills/niexiao-fde-05-product-matrix/SKILL.md",
+      "bytes": 14544,
+      "md5": "96772908ad01eed0b38c751fefa18c05"
+    },
+    {
+      "path": "skills/niexiao-fde-06-incentive-split/SKILL.md",
+      "bytes": 7108,
+      "md5": "f921857b60780994e525761d64dcb178"
+    },
+    {
+      "path": "skills/niexiao-fde-07-five-dimension/SKILL.md",
+      "bytes": 6688,
+      "md5": "2e1fcd94a29ca32089d8aae9440fbced"
+    },
+    {
+      "path": "skills/niexiao-fde-08-wbs/SKILL.md",
+      "bytes": 6722,
+      "md5": "01c010f6bf606245dd4fece3ac0d96b7"
+    },
+    {
+      "path": "skills/niexiao-fde-09-pilot-review/SKILL.md",
+      "bytes": 6822,
+      "md5": "111b0e609e89c45a054fa144d82b8da1"
+    },
+    {
+      "path": "skills/niexiao-fde-10-skill-extract/SKILL.md",
+      "bytes": 15493,
+      "md5": "7ca8b3c95dc9d902db3d238e472fa7c5"
+    },
+    {
+      "path": "skills/niexiao-fde-11-agent-builder/SKILL.md",
+      "bytes": 17941,
+      "md5": "a4868083bfb1c15ffecff59c8e80b692"
+    },
+    {
+      "path": "skills/niexiao-fde-12-three-program/SKILL.md",
+      "bytes": 19304,
+      "md5": "2f758b9438a00d6776a6e452621e49a1"
+    },
+    {
+      "path": "skills/niexiao-fde-13-ip-positioning/SKILL.md",
+      "bytes": 24059,
+      "md5": "a2727c54027598a695b38dc580eb52fa"
+    },
+    {
+      "path": "skills/niexiao-fde-14-video-script/SKILL.md",
+      "bytes": 51292,
+      "md5": "725250423f8efb5e04855ef484a106f6"
+    },
+    {
+      "path": "skills/niexiao-fde-15-opc/SKILL.md",
+      "bytes": 19434,
+      "md5": "23c0a04fd02aa57fbccd0965cc3e6a68"
+    }
+  ]
+}
