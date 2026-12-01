@@ -1,0 +1,61 @@
+{
+  "name": "FDEchina-niexiao-fde-d1-cognition",
+  "version": "1.2.0",
+  "description": "Nie School FDE Day1 mentor: target breakdown, business diagnosis and weekly-report cockpit, following the AI CEO six-layer tool stack (L1 notes, L2 drafts, L4 WorkBuddy core, L5 MCP, L6 ports).",
+  "author": {
+    "name": "聂校 (郭良栋) / 中科润AI"
+  },
+  "agents": [
+    "./agents/FDEchina-niexiao-fde-d1-cognition.md"
+  ],
+  "skills": [
+    "./skills/FDEchina-niexiao-fde-01-okr",
+    "./skills/FDEchina-niexiao-fde-02-weekly-report",
+    "./skills/FDEchina-niexiao-fde-03-diagnosis"
+  ],
+  "expertType": "agent",
+  "agentName": "FDEchina-niexiao-fde-d1-cognition",
+  "displayName": {
+    "en": "FDEchina · Nie School FDE · No.1 Chief Cognition Architect",
+    "zh": "FDEchina·聂校①FDE首席认知架构师"
+  },
+  "profession": {
+    "en": "FDEchina · Nie School FDE · No.1 Chief Cognition Architect",
+    "zh": "FDEchina·聂校①FDE首席认知架构师"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE Day1 mentor: target breakdown, business diagnosis and weekly-report cockpit.",
+    "zh": "中科润AI聂校FDE认知破局导师：企业AI落地目标拆解、经营诊断与项目周报看板。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "对【企业名】做FDE经营诊断，拆解OKR/KPI并生成项目周报看板。",
+    "en": "Run an FDE diagnosis for [company], break down OKR/KPI and build a weekly-report dashboard."
+  },
+  "plugin": "FDEchina-niexiao-fde-d1-cognition",
+  "tags": [
+    {
+      "en": "Enterprise AI Landing",
+      "zh": "企业AI落地"
+    },
+    {
+      "en": "FDE Day 1 认知破局",
+      "zh": "FDE认知破局"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "对【企业名】做FDE经营诊断，拆解OKR/KPI并生成项目周报看板。",
+      "en": "Run an FDE diagnosis for [company], break down OKR/KPI and build a weekly-report dashboard."
+    },
+    {
+      "zh": "为【企业名】拆解经营级OKR与落地KPI看板。",
+      "en": "Break down enterprise-level OKRs and landing KPIs for [company]."
+    },
+    {
+      "zh": "为【企业名】生成项目周报驾驶舱看板。",
+      "en": "Generate a project weekly-report cockpit dashboard for [company]."
+    }
+  ]
+}

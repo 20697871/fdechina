@@ -1,0 +1,61 @@
+{
+  "name": "FDEchina-niexiao-fde-d4-tech",
+  "version": "1.2.0",
+  "description": "Nie School FDE Day4 mentor: three-tier skill extraction, one-master-Agent building and minimal port-tier planning, following the AI CEO six-layer tool stack (L1 notes, L2 drafts, L4 WorkBuddy core, L5 MCP, L6 ports).",
+  "author": {
+    "name": "聂校 (郭良栋) / 中科润AI"
+  },
+  "agents": [
+    "./agents/FDEchina-niexiao-fde-d4-tech.md"
+  ],
+  "skills": [
+    "./skills/FDEchina-niexiao-fde-10-skill-extract",
+    "./skills/FDEchina-niexiao-fde-11-agent-builder",
+    "./skills/FDEchina-niexiao-fde-12-three-program"
+  ],
+  "expertType": "agent",
+  "agentName": "FDEchina-niexiao-fde-d4-tech",
+  "displayName": {
+    "en": "FDEchina · Nie School FDE · No.4 Chief Tech Architect",
+    "zh": "FDEchina·聂校④FDE首席技术架构师"
+  },
+  "profession": {
+    "en": "FDEchina · Nie School FDE · No.4 Chief Tech Architect",
+    "zh": "FDEchina·聂校④FDE首席技术架构师"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE Day4 mentor: three-tier skill extraction, one-master-Agent building and minimal port-tier planning.",
+    "zh": "中科润AI聂校FDE高阶技术导师：岗位Skill三层萃取、一企一主Agent搭建与端口分级规划。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "为【企业名】萃取岗位经验，搭建一企一主Agent并判定端口必要性。",
+    "en": "Extract job expertise for [company], build a single master Agent and judge port necessity."
+  },
+  "plugin": "FDEchina-niexiao-fde-d4-tech",
+  "tags": [
+    {
+      "en": "Enterprise AI Landing",
+      "zh": "企业AI落地"
+    },
+    {
+      "en": "FDE Day 4 高阶技术",
+      "zh": "FDE高阶技术"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "为【企业名】萃取岗位经验，搭建一企一主Agent并判定端口必要性。",
+      "en": "Extract job expertise for [company], build a single master Agent and judge port necessity."
+    },
+    {
+      "zh": "为【企业名】萃取岗位经验并封装为Skill。",
+      "en": "Extract job expertise for [company] and package it into a Skill."
+    },
+    {
+      "zh": "为【企业名】搭建行业专属专家Agent。",
+      "en": "Build an industry-specific expert Agent for [company]."
+    }
+  ]
+}

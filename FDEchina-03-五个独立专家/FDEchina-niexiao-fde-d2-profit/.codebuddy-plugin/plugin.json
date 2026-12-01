@@ -1,0 +1,61 @@
+{
+  "name": "FDEchina-niexiao-fde-d2-profit",
+  "version": "1.2.0",
+  "description": "Nie School FDE Day2 mentor: AI ROI estimation, 11-product matching and incremental share-split, following the AI CEO six-layer tool stack (L1 notes, L2 drafts, L4 WorkBuddy core, L5 MCP, L6 ports).",
+  "author": {
+    "name": "聂校 (郭良栋) / 中科润AI"
+  },
+  "agents": [
+    "./agents/FDEchina-niexiao-fde-d2-profit.md"
+  ],
+  "skills": [
+    "./skills/FDEchina-niexiao-fde-04-roi",
+    "./skills/FDEchina-niexiao-fde-05-product-matrix",
+    "./skills/FDEchina-niexiao-fde-06-incentive-split"
+  ],
+  "expertType": "agent",
+  "agentName": "FDEchina-niexiao-fde-d2-profit",
+  "displayName": {
+    "en": "FDEchina · Nie School FDE · No.2 Chief Profit Architect",
+    "zh": "FDEchina·聂校②FDE首席盈利架构师"
+  },
+  "profession": {
+    "en": "FDEchina · Nie School FDE · No.2 Chief Profit Architect",
+    "zh": "FDEchina·聂校②FDE首席盈利架构师"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE Day2 mentor: AI ROI estimation, 11-product matching and incremental share-split.",
+    "zh": "中科润AI聂校FDE商业盈利导师：AI改造ROI测算、11条产品匹配与增量分成核算。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "为【企业名】测算AI改造ROI，匹配FDE产品并核算增量分成。",
+    "en": "Estimate the AI ROI for [company], match FDE products and calculate incremental share-split."
+  },
+  "plugin": "FDEchina-niexiao-fde-d2-profit",
+  "tags": [
+    {
+      "en": "Enterprise AI Landing",
+      "zh": "企业AI落地"
+    },
+    {
+      "en": "FDE Day 2 商业盈利",
+      "zh": "FDE商业盈利"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "为【企业名】测算AI改造ROI，匹配FDE产品并核算增量分成。",
+      "en": "Estimate the AI ROI for [company], match FDE products and calculate incremental share-split."
+    },
+    {
+      "zh": "为【企业名】做AI项目的保守/基准/乐观三场景ROI测算。",
+      "en": "Run conservative/baseline/optimistic ROI scenarios for [company]'s AI project."
+    },
+    {
+      "zh": "为【企业名】从11条FDE产品线匹配主推并出报价。",
+      "en": "Match the best FDE product line from 11 options for [company] with pricing."
+    }
+  ]
+}

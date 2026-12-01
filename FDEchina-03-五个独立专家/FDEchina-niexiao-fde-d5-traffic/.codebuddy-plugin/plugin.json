@@ -1,0 +1,61 @@
+{
+  "name": "FDEchina-niexiao-fde-d5-traffic",
+  "version": "1.2.0",
+  "description": "Nie School FDE Day5 mentor: IP positioning, lead-gen scripts and OPC share-split, following the AI CEO six-layer tool stack (L1 notes, L2 drafts, L4 WorkBuddy core, L5 MCP, L6 ports).",
+  "author": {
+    "name": "聂校 (郭良栋) / 中科润AI"
+  },
+  "agents": [
+    "./agents/FDEchina-niexiao-fde-d5-traffic.md"
+  ],
+  "skills": [
+    "./skills/FDEchina-niexiao-fde-13-ip-positioning",
+    "./skills/FDEchina-niexiao-fde-14-video-script",
+    "./skills/FDEchina-niexiao-fde-15-opc"
+  ],
+  "expertType": "agent",
+  "agentName": "FDEchina-niexiao-fde-d5-traffic",
+  "displayName": {
+    "en": "FDEchina · Nie School FDE · No.5 Chief Traffic Architect",
+    "zh": "FDEchina·聂校⑤FDE首席流量架构师"
+  },
+  "profession": {
+    "en": "FDEchina · Nie School FDE · No.5 Chief Traffic Architect",
+    "zh": "FDEchina·聂校⑤FDE首席流量架构师"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE Day5 mentor: IP positioning, lead-gen scripts and OPC share-split.",
+    "zh": "中科润AI聂校FDE流量闭环导师：个人IP定位、获客剧本产出与OPC搭档分润。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "为【企业名】做个人IP定位，产出获客剧本并设计OPC搭档分润。",
+    "en": "Position the personal IP for [company], produce lead-gen scripts and design OPC share-split."
+  },
+  "plugin": "FDEchina-niexiao-fde-d5-traffic",
+  "tags": [
+    {
+      "en": "Enterprise AI Landing",
+      "zh": "企业AI落地"
+    },
+    {
+      "en": "FDE Day 5 流量闭环",
+      "zh": "FDE流量闭环"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "为【企业名】做个人IP定位，产出获客剧本并设计OPC搭档分润。",
+      "en": "Position the personal IP for [company], produce lead-gen scripts and design OPC share-split."
+    },
+    {
+      "zh": "为【企业名】做个人IP定位与人设卡。",
+      "en": "Position the personal IP and persona for [company]."
+    },
+    {
+      "zh": "为【企业名】批量产出B端获客短视频剧本。",
+      "en": "Produce B2B lead-gen short-video scripts for [company]."
+    }
+  ]
+}
