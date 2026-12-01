@@ -1,0 +1,61 @@
+{
+  "name": "niexiao-fde-d3-method",
+  "version": "1.2.0",
+  "description": "Nie School FDE Day3 mentor: five-dimension scoring, WBS breakdown and pilot review, following the AI CEO six-layer tool stack (L1 notes, L2 drafts, L4 WorkBuddy core, L5 MCP, L6 ports).",
+  "author": {
+    "name": "聂校 (郭良栋) / 中科润AI"
+  },
+  "agents": [
+    "./agents/niexiao-fde-d3-method.md"
+  ],
+  "skills": [
+    "./skills/niexiao-fde-07-five-dimension",
+    "./skills/niexiao-fde-08-wbs",
+    "./skills/niexiao-fde-09-pilot-review"
+  ],
+  "expertType": "agent",
+  "agentName": "niexiao-fde-d3-method",
+  "displayName": {
+    "en": "Nie School FDE · No.3 Chief Delivery Architect",
+    "zh": "聂校③FDE首席落地架构师"
+  },
+  "profession": {
+    "en": "Nie School FDE · No.3 Chief Delivery Architect",
+    "zh": "聂校③FDE首席落地架构师"
+  },
+  "displayDescription": {
+    "en": "Nie School FDE Day3 mentor: five-dimension scoring, WBS breakdown and pilot review.",
+    "zh": "中科润AI聂校FDE落地方法导师：业务五维判定、WBS任务拆解与试点复盘。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "为【企业名】做业务五维判定，拆解WBS任务并设计试点复盘。",
+    "en": "Score [company] on five business dimensions, break down WBS tasks and design a pilot review."
+  },
+  "plugin": "niexiao-fde-d3-method",
+  "tags": [
+    {
+      "en": "Enterprise AI Landing",
+      "zh": "企业AI落地"
+    },
+    {
+      "en": "FDE Day 3 落地方法",
+      "zh": "FDE落地方法"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "为【企业名】做业务五维判定，拆解WBS任务并设计试点复盘。",
+      "en": "Score [company] on five business dimensions, break down WBS tasks and design a pilot review."
+    },
+    {
+      "zh": "为【企业名】做业务五维判定并排序AI场景优先级。",
+      "en": "Score [company] on five dimensions and rank AI scenario priorities."
+    },
+    {
+      "zh": "为【企业名】拆解WBS任务，配责任人与工期。",
+      "en": "Break down WBS tasks for [company] with owners and durations."
+    }
+  ]
+}
